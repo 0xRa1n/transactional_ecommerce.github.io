@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/css/homepage.css" />
+    <link rel="stylesheet" href="assets/css/cart.css" />
+    <link rel="stylesheet" href="assets/css/order_complete.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <title>Order Received - TechTonic</title>
+  </head>
+  <style></style>
+  <body>
+    <header>
+      <div class="top-nav">
+        <div class="left-section">
+          <img
+            src="https://scontent.fmnl33-2.fna.fbcdn.net/v/t1.15752-9/575507886_4294411327509183_5815530201296324873_n.png?_nc_cat=103&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeHwXheHKm5yBolOaM0MajbvOiS1gabvwso6JLWBpu_CytoWQYUwsthj40JItK66s4M&_nc_ohc=4ISTIuz_d7EQ7kNvwG04oh8&_nc_oc=Adl1Ux2gi9EwLopdRIQ9-CZ5OlpIffB3fS21ca6PWg8Z7_6pUFKxdJ0G8pVVwB9cqeA&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.fmnl33-2.fna&oh=03_Q7cD3wGw0YU0yBYCopV-JwvsAOiCR754TnuETcL7RW_H0nz4bA&oe=692FBD7F"
+            alt="Logo"
+          />
+          <nav class="main-links">
+            <a href="./index.html">Home</a>
+            <a href="./about_us.html">About Us</a>
+            <a href="./contact_us.html">Contact Us</a>
+          </nav>
+        </div>
+        <div class="right-section">
+          <div class="search-container">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="text"
+              id="search-input"
+              placeholder="Search"
+              autocomplete="off"
+            />
+            <div id="search-results"></div>
+          </div>
+          <a href="cart.html">
+            <i class="fa-solid fa-cart-shopping cart-icon"></i
+          ></a>
+        </div>
+      </div>
+      <div class="bottom-nav">
+        <a href="products/computer_components/computer_components.html"
+          >PC Components</a
+        >
+        <a href="./products/hardware/hardware.html">Hardware</a>
+        <a href="./products/software/software.html">Software</a>
+        <a href="./products/shop_all.html">Shop All</a>
+      </div>
+    </header>
+
+    <div class="checkout-container">
+      <div class="form-section">
+        <form>
+          <h2>Order Received</h2>
+          <p>
+            Thank you for your order! Your order has been received and is being
+            processed.
+          </p>
+          <br /><br />
+
+          <!-- print the item and billing info -->
+          <div id="order-details-wrapper">
+            <div id="order-details" class="order-column"></div>
+            <div id="order-summary" class="order-column"></div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <footer>&copy; 2025 TechTonic. All rights reserved.</footer>
+  </body>
+  <script src="assets/js/checkout.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script
+    type="module"
+    src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+  ></script>
+  <script
+    nomodule
+    src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+  ></script>
+</html>

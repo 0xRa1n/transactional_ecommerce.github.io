@@ -1,0 +1,192 @@
+html {
+  height: 100%;
+}
+
+body {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  margin: 0; /* Ensure no default margin */
+}
+
+footer {
+  background-color: #007b9e; /* Match header color */
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  width: 100%;
+  margin-top: auto; /* This is the key property */
+}
+
+.product-wrapper {
+  width: 80%;
+  margin: 28px auto; /* center under the header */
+  max-width: 1200px; /* optional limit */
+  box-sizing: border-box;
+}
+
+/* Card */
+.card {
+  background-color: #dcdcdc;
+  color: #111;
+  padding: 40px;
+  display: flex; /* Lays out image and text-block side-by-side */
+  align-items: center;
+  border-radius: 2px;
+  justify-content: space-between;
+  margin-bottom: 20px; /* Add space between cart items */
+}
+
+.card img {
+  width: 280px;
+  height: 220px;
+  object-fit: contain;
+  background: #cfcfcf;
+  display: block;
+  border-radius: 2px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-grow: 1;
+}
+
+.product-details {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.product-info h1 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: #111;
+}
+
+.product-info h2 {
+  margin: 0 0 18px;
+  font-size: 18px;
+  color: #111;
+}
+.cart-actions {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 16px;
+  align-items: center;
+}
+
+.quantity-input {
+  width: 60px;
+  height: 44px;
+  text-align: center;
+  border: 1px solid #bfbfbf;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.remove-btn {
+  background: #e53935;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 44px;
+  height: 44px;
+  font-size: 18px;
+}
+
+/* Buttons */
+.button-group {
+  margin-top: 10px; /* Adds space above the buttons */
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.buy-btn,
+.cart-btn {
+  background: #49a84a;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  height: 44px; /* Set a fixed height for both buttons */
+  box-sizing: border-box; /* Ensure padding is included in the height */
+}
+
+.buy-btn {
+  padding: 0 70px; /* Adjust padding for the text button */
+}
+
+.cart-btn {
+  padding: 0; /* Remove padding to rely on width/height */
+  width: 44px; /* Set width equal to height for a square shape */
+}
+
+.cart-btn ion-icon {
+  font-size: 22px; /* Adjust icon size if needed */
+}
+
+/* Tabs (same width as wrapper) */
+.tabs-container {
+  width: 100%;
+  margin-top: 26px;
+  background: #d9d9d9;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.tab-buttons {
+  display: flex;
+  background: #bfbfbf;
+}
+
+.tab-button {
+  background: transparent;
+  border: none;
+  padding: 12px 18px;
+  cursor: pointer;
+  color: #111;
+  font-weight: 600;
+}
+
+.tab-button.active {
+  background: #d9d9d9;
+}
+
+.tab-content {
+  padding: 18px;
+  background: #e6e6e6;
+  color: #111;
+}
+
+.tab-panel {
+  display: none;
+}
+.tab-panel.active {
+  display: block;
+}
+
+/* small responsive tweak */
+@media (max-width: 800px) {
+  .card {
+    flex-direction: column;
+    padding: 30px;
+  }
+  .card img {
+    width: 80%;
+    height: auto;
+  }
+  .product-wrapper {
+    width: 100%;
+  }
+}
